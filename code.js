@@ -49,7 +49,3 @@ function computerChoice() {
         return "SCISSORS";
     }
 }
-//user input
-//compare
-//update score
-//win condition
